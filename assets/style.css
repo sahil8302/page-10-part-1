@@ -1,0 +1,154 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+      font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.min-100vh{
+    min-height: 100vh;
+}
+
+.items-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.row{
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+    .contact-section {
+        display: flex;
+        flex-wrap:wrap ;
+      background: url(../assets/images/da214d7286d2437ba4f542fe9d7d74b03f248457.png) center center/cover no-repeat;
+      border-radius: 20px;
+      width: 1140px;
+      padding: 60px 40px;
+      position: relative;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+    .contact-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: #FF0000BF;
+      border-radius: 20px;
+      z-index: 0;
+    }
+    .contact-content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .contact-content h1 {
+    font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 56px;
+text-align: center;
+text-transform: capitalize;
+
+    }
+    .contact-content p {
+      font-family: Plus Jakarta Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+text-align: center;
+
+    }
+    .btn {
+      display: inline-block;
+      background-color: #FFFFFF;
+      color: #FF0000;
+      font-size: 1rem;
+      padding: 14px 36px;
+      border-radius: 50px;
+      box-shadow: 0 4px 8px rgb(255 0 0 / 0.3);
+      font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+border: none;
+font-size: 18px;
+line-height: 100%;
+margin-top: 12px;
+
+
+ 
+    }
+    .btn:hover,
+    .btn:focus {
+      background-color: #ff0000bf;
+      color: white;
+      box-shadow: 0 6px 12px rgb(255 0 0 / 0.6);
+      outline: none;
+    }
+
+    h1{
+      font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 56px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #FFFFFF;
+
+    }
+
+    p{
+      font-family: Plus Jakarta Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+    }
+
+
+    @media (max-width: 991px) {
+      .contact-section {
+        padding: 40px 20px;
+        width: 100%;
+      }
+      .contact-content h1 {
+        font-size: 32px;
+      }
+      .contact-content p {
+        font-size: 16px;
+      }
+      .btn {
+        font-size: 16px;
+        padding: 12px 28px;
+      }
+      
+    }
+   
